@@ -1,0 +1,8 @@
+:root{--bg:#0d041c;--ink:#fff0c8;--mark:#ffa01a;--title:"Futura-CondensedExtraBold","Futura Condensed ExtraBold",Futura,Impact,"Arial Narrow",sans-serif;--text:Futura,"Avenir Next","Century Gothic",sans-serif}
+body{background:linear-gradient(#0d041c,#20063c 40rem,#0d041c 90rem)}
+h1,h2{font-weight:800;color:#fff0c8}.hero h1{font-size:clamp(4rem,12vw,7.6rem);line-height:.98;text-transform:uppercase;color:#0d041c;-webkit-text-stroke:.09em #ffa01a;paint-order:stroke fill;filter:drop-shadow(0 0 0 #0d041c) drop-shadow(0 .05em 0 #ff2ac4)}
+.hero .soon{color:#ffa01a}
+.road{position:relative;border:5px solid #0d041c;outline:3px solid #ffa01a;border-radius:26px;overflow:hidden;background:#20063c}.road svg{display:block;width:100%}
+.road .sun{transform-box:fill-box;transform-origin:center;transition:transform .9s cubic-bezier(.2,1.4,.4,1)}.road .p{transition:transform .4s,opacity .3s}
+.toy .row{flex-wrap:nowrap}.toy .row button{flex:1;font-family:var(--title);font-size:1.7rem;border-radius:18px 18px 6px 6px;color:#fff0c8;border:4px solid #0d041c;outline:2px solid #fff0c8;background:#0d6fe0}.toy .row button.bad{background:#d3121f}.toy .row button.go{background:#ffa01a;color:#0d041c;border-radius:18px}
+.watch video{border-radius:34px;border:6px solid #ffa01a}.watch h2{color:#ffa01a}.page h1{color:#ffa01a}
