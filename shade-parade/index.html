@@ -8,4 +8,5 @@ brolly='<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="#fff8e7" s
 const beach=document.getElementById('beach'),say=document.getElementById('say'),buttons=[...document.querySelectorAll('[data-d]')];
 function draw(d){const cool=d==-3;beach.innerHTML=[...Array(9)].map((_,i)=>`<i class="${i==4+d?'shade':''}">${i==4?brolly:i==1?cone.replace('MOUTH',cool?'<path d="M25 31q5 5 10 0" fill="none" stroke="#3a2a1c" stroke-width="2.500"/>':'<path d="M25 34q5-5 10 0" fill="none" stroke="#3a2a1c" stroke-width="2.500"/>'):''}</i>`).join('');
 buttons.forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==d));say.textContent=cool?'Saved! Shade always falls away from the sun.':'The ice cream is in the sun. Move the sun to save it.'}
-buttons.forEach(b=>b.onclick=()=>draw(+b.dataset.d));draw(3);</script></body></html>
+buttons.forEach(b=>b.onclick=()=>draw(+b.dataset.d));draw(3);
+const from=new URLSearchParams(location.search).get('from');if(/^[a-z0-9-]{1,30}$/.test(from||''))document.querySelector('.get').href=`https://apps.apple.com/app/apple-store/id6852871023?pt=130086934&ct=${from}&mt=8`;</script></body></html>
