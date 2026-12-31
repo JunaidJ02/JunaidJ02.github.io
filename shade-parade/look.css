@@ -5,4 +5,4 @@
 .beach i{display:grid;place-items:center;transition:background .25s}.beach i.shade{background:#2a1a4a8c}.beach svg{width:78%}
 .toy .row button{background:#ffe08a;border:2.5px solid var(--ink);border-radius:14px;font-weight:700}.toy .row button[aria-pressed=true]{background:#d98a1f;color:#fff}
 .watch video{border-radius:28px;border:5px solid var(--ink)}
-.hero .get{display:inline-block;background:#c9382f;color:#fff8e7;text-decoration:none;padding:13px 20px;border-radius:14px;border:2.5px solid var(--ink)}.hero .get:focus-visible{outline:4px solid #17645f;outline-offset:3px}
+.get{display:inline-block;font-weight:700;background:#c9382f;color:#fff8e7;text-decoration:none;padding:13px 20px;border-radius:14px;border:2.5px solid var(--ink)}#more{text-align:center;margin-top:14px}#more[hidden]{display:none}.get:focus-visible{outline:4px solid #17645f;outline-offset:3px}
